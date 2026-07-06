@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Intensity — Gym & Workout Knowledge</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <div class="logo">Inten<span>sity</span></div>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#muscle-groups">Muscles</a></li>
+        <li><a href="#home-workout">Home Workout</a></li>
+        <li><a href="#gym-session">Gym Session</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#tips">Tips</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Your Complete Training Resource</p>
+      <h1 class="hero-title">BUILD<br><span>YOUR BODY.</span><br>GAIN YOUR STRENGTH.</h1>
+      <p class="hero-sub">Science-backed workouts, muscle-specific training and expert tips — whether you train at home or in the gym.</p>
+      <div class="hero-btns">
+        <a href="#home-workout" class="btn btn-primary">Home Workout</a>
+        <a href="#gym-session" class="btn btn-outline">Gym Session</a>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num" data-target="50">0</span><span class="stat-label">Exercises</span></div>
+      <div class="stat"><span class="stat-num" data-target="8">0</span><span class="stat-label">Muscle Groups</span></div>
+      <div class="stat"><span class="stat-num" data-target="12">0</span><span class="stat-label">Programs</span></div>
+      <div class="stat"><span class="stat-num" data-target="100">0</span><span class="stat-label">Tips</span></div>
+    </div>
+    <div class="scroll-hint">SCROLL DOWN <span class="arrow-down">↓</span></div>
+  </section>
+
+  <!-- MUSCLE GROUPS -->
+  <section id="muscle-groups">
+    <div class="section-header">
+      <p class="section-eyebrow">CHOSSE MUSLE GROUPS</p>
+      <h2>MUSCLE GROUPS</h2>
+      <p class="section-sub">Click a muscle group to explore targeted exercises, anatomy and training tips.</p>
+    </div>
+    <div class="muscle-grid">
+      <div class="muscle-card" data-muscle="chest" onclick="openMuscleModal('chest')">
+        <div class="muscle-icon">💪</div>
+        <div class="muscle-svg chest-svg">
+          <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="25" cy="38" rx="18" ry="14" fill="#00E5FF" opacity="0.15" stroke="#00E5FF" stroke-width="1.5"/>
+            <ellipse cx="55" cy="38" rx="18" ry="14" fill="#00E5FF" opacity="0.15" stroke="#00E5FF" stroke-width="1.5"/>
+            <line x1="40" y1="24" x2="40" y2="56" stroke="#444" stroke-width="2"/>
+            <line x1="22" y1="26" x2="40" y2="32" stroke="#00E5FF" stroke-width="1" opacity="0.6"/>
+            <line x1="58" y1="26" x2="40" y2="32" stroke="#00E5FF" stroke-width="1" opacity="0.6"/>
+          </svg>
+        </div>
+        <h3>Chest</h3>
+        <p>Pectoralis Major & Minor</p>
+        <span class="muscle-tag">6 exercises</span>
+      </div>
+      <div class="muscle-card" data-muscle="back" onclick="openMuscleModal('back')">
+        <div class="muscle-icon">🏋️</div>
+        <div class="muscle-svg">
+          <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20,20 Q40,15 60,20 L65,60 Q40,68 15,60 Z" fill="#FF6B35" opacity="0.15" stroke="#FF6B35" stroke-width="1.5"/>
+            <line x1="40" y1="18" x2="40" y2="65" stroke="#555" stroke-width="2"/>
+            <ellipse cx="28" cy="35" rx="8" ry="12" fill="#FF6B35" opacity="0.2"/>
+            <ellipse cx="52" cy="35" rx="8" ry="12" fill="#FF6B35" opacity="0.2"/>
+          </svg>
+        </div>
+        <h3>Back</h3>
+        <p>Lats, Rhomboids, Traps</p>
+        <span class="muscle-tag">8 exercises</span>
+      </div>
+      <div class="muscle-card" data-muscle="shoulders" onclick="openMuscleModal('shoulders')">
+        <div class="muscle-icon">🔱</div>
+        <div class="muscle-svg">
+          <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="18" cy="35" r="12" fill="#A855F7" opacity="0.15" stroke="#A855F7" stroke-width="1.5"/>
+            <circle cx="62" cy="35" r="12" fill="#A855F7" opacity="0.15" stroke="#A855F7" stroke-width="1.5"/>
+            <rect x="30" y="28" width="20" height="20" rx="4" fill="#A855F7" opacity="0.1" stroke="#A855F7" stroke-width="1"/>
+          </svg>
+        </div>
+        <h3>Shoulders</h3>
+        <p>Anterior, Lateral, Posterior Deltoid</p>
+        <span class="muscle-tag">7 exercises</span>
+      </div>
+      <div class="muscle-card" data-muscle="arms" onclick="openMuscleModal('arms')">
+        <div class="muscle-icon">💪</div>
+        <div class="muscle-svg">
+          <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="20" cy="40" rx="8" ry="20" fill="#F59E0B" opacity="0.15" stroke="#F59E0B" stroke-width="1.5"/>
+            <ellipse cx="60" cy="40" rx="8" ry="20" fill="#F59E0B" opacity="0.15" stroke="#F59E0B" stroke-width="1.5"/>
+            <ellipse cx="20" cy="42" rx="5" ry="10" fill="#F59E0B" opacity="0.2"/>
+            <ellipse cx="60" cy="42" rx="5" ry="10" fill="#F59E0B" opacity="0.2"/>
+          </svg>
+        </div>
+        <h3>Arms</h3>
+        <p>Biceps, Triceps, Forearms</p>
+        <span class="muscle-tag">9 exercises</span>
+      </div>
+      <div class="muscle-card" data-muscle="core" onclick="openMuscleModal('core')">
+        <div class="muscle-icon">⚡</div>
+        <div class="muscle-svg">
+          <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+            <rect x="28" y="20" width="24" height="44" rx="6" fill="#10B981" opacity="0.15" stroke="#10B981" stroke-width="1.5"/>
+            <line x1="40" y1="20" x2="40" y2="64" stroke="#10B981" stroke-width="1.5" opacity="0.5"/>
+            <line x1="28" y1="32" x2="52" y2="32" stroke="#10B981" stroke-width="1" opacity="0.4"/>
+            <line x1="28" y1="42" x2="52" y2="42" stroke="#10B981" stroke-width="1" opacity="0.4"/>
+            <line x1="28" y1="52" x2="52" y2="52" stroke="#10B981" stroke-width="1" opacity="0.4"/>
+          </svg>
+        </div>
+        <h3>Core</h3>
+        <p>Abs, Obliques, Lower Back</p>
+        <span class="muscle-tag">8 exercises</span>
+      </div>
+      <div class="muscle-card" data-muscle="legs" onclick="openMuscleModal('legs')">
+        <div class="muscle-icon">🦵</div>
+        <div class="muscle-svg">
+          <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="26" cy="40" rx="10" ry="25" fill="#EF4444" opacity="0.15" stroke="#EF4444" stroke-width="1.5"/>
+            <ellipse cx="54" cy="40" rx="10" ry="25" fill="#EF4444" opacity="0.15" stroke="#EF4444" stroke-width="1.5"/>
+            <ellipse cx="26" cy="35" rx="7" ry="14" fill="#EF4444" opacity="0.2"/>
+            <ellipse cx="54" cy="35" rx="7" ry="14" fill="#EF4444" opacity="0.2"/>
+          </svg>
+        </div>
+        <h3>Legs</h3>
+        <p>Quads, Hamstrings, Glutes, Calves</p>
+        <span class="muscle-tag">10 exercises</span>
+      </div>
+      <div class="muscle-card" data-muscle="glutes" onclick="openMuscleModal('glutes')">
+        <div class="muscle-icon">🏃</div>
+        <div class="muscle-svg">
+          <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="25" cy="45" rx="16" ry="18" fill="#EC4899" opacity="0.15" stroke="#EC4899" stroke-width="1.5"/>
+            <ellipse cx="55" cy="45" rx="16" ry="18" fill="#EC4899" opacity="0.15" stroke="#EC4899" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <h3>Glutes</h3>
+        <p>Gluteus Maximus, Medius, Minimus</p>
+        <span class="muscle-tag">6 exercises</span>
+      </div>
+      <div class="muscle-card" data-muscle="calves" onclick="openMuscleModal('calves')">
+        <div class="muscle-icon">⬇️</div>
+        <div class="muscle-svg">
+          <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="25" cy="48" rx="10" ry="18" fill="#06B6D4" opacity="0.15" stroke="#06B6D4" stroke-width="1.5"/>
+            <ellipse cx="55" cy="48" rx="10" ry="18" fill="#06B6D4" opacity="0.15" stroke="#06B6D4" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <h3>Calves</h3>
+        <p>Gastrocnemius & Soleus</p>
+        <span class="muscle-tag">4 exercises</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOME WORKOUT SECTION -->
+  <section id="home-workout">
+    <div class="section-header">
+      <p class="section-eyebrow">No Equipment Needed</p>
+      <h2>HOME WORKOUT</h2>
+      <p class="section-sub">Effective bodyweight training you can do anywhere. No gym, no excuses.</p>
+    </div>
+
+    <div class="workout-tabs">
+      <button class="tab-btn active" data-tab="hw-beginner">Beginner</button>
+      <button class="tab-btn" data-tab="hw-intermediate">Intermediate</button>
+      <button class="tab-btn" data-tab="hw-advanced">Advanced</button>
+    </div>
+
+    <div class="tab-content active" id="hw-beginner">
+      <div class="exercise-grid">
+        <div class="ex-card">
+          <div class="ex-badge">Chest</div>
+          <div class="ex-img knee-pushup"></div>
+          <div class="ex-body">
+            <h4>Knee Push-Ups</h4>
+            <p>Start on knees and hands. Lower chest to floor, push back up. Perfect for building initial chest strength.</p>
+            <div class="ex-meta">
+              <span>📦 3 Sets</span><span>⏱ 10 Reps</span><span>😴 60s Rest</span>
+            </div>
+            <div class="muscles-hit"><strong>Muscles:</strong> Chest, Triceps, Shoulders</div>
+          </div>
+        </div>
+        <div class="ex-card">
+          <div class="ex-badge">Core</div>
+          <div class="ex-img plank"></div>
+          <div class="ex-body">
+            <h4>Plank Hold</h4>
+            <p>Forearms on ground, body straight as a board. Engage your core throughout. Build core foundation.</p>
+            <div class="ex-meta">
+              <span>📦 3 Sets</span><span>⏱ 20s</span><span>😴 45s Rest</span>
+            </div>
+            <div class="muscles-hit"><strong>Muscles:</strong> Core, Shoulders, Glutes</div>
+          </div>
+        </div>
+        <div class="ex-card">
+          <div class="ex-badge">Legs</div>
+          <div class="ex-img squat"></div>
+          <div class="ex-body">
+            <h4>Bodyweight Squats</h4>
+            <p>Feet shoulder-width, toes slightly out. Lower until thighs parallel, drive through heels back up.</p>
+            <div class="ex-meta">
+              <span>📦 3 Sets</span><span>⏱ 15 Reps</span><span>😴 60s Rest</span>
+            </div>
+            <div class="muscles-hit"><strong>Muscles:</strong> Quads, Glutes, Hamstrings</div>
+          </div>
+        </div>
+        <div class="ex-card">
+          <div class="ex-badge">Back</div>
+          <div class="ex-img superman"></div>
+          <div class="ex-body">
+            <h4>Superman Hold</h4>
+            <p>Lie face down, lift arms and legs simultaneously. Hold at the top to activate your entire posterior chain.</p>
+            <div class="ex-meta">
+              <span>📦 3 Sets</span><span>⏱ 12 Reps</span><span>😴 45s Rest</span>
+            </div>
+            <div class="muscles-hit"><strong>Muscles:</strong> Lower Back, Glutes, Hamstrings</div>
+          </div>
+        </div>
+        <div class="ex-card">
+          <div class="ex-badge">Arms</div>
+          <div class="ex-img tricep-dip"></div>
+          <div class="ex-body">
+            <h4>Chair Tricep Dips</h4>
+            <p>Hands on chair edge, feet forward. Bend elbows to lower body, press back up. Great tricep builder.</p>
+            <div class="ex-meta">
+              <span>📦 3 Sets</span><span>⏱ 10 Reps</span><span>😴 60s Rest</span>
+            </div>
+            <div class="muscles-hit"><strong>Muscles:</strong> Triceps, Chest, Shoulders</div>
+          </div>
+        </div>
+        <div class="ex-card">
+          <div class="ex-badge">Glutes</div>
+          <div class="ex-img glute-bridge"></div>
+          <div class="ex-body">
+            <h4>Glute Bridge</h4>
+            <p>Lie on back, knees bent. Drive hips up by squeezing glutes. Hold at top for full activation.</p>
+            <div class="ex-meta">
+              <span>📦 3 Sets</span><span>⏱ 15 Reps</span><span>😴 45s Rest</span>
+            </div>
+            <div class="muscles-hit"><strong>Muscles:</strong> Glutes, Hamstrings, Core</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-content" id="hw-intermediate">
+      <div class="exercise-grid">
+        <div class="ex-card">
+          <div class="ex-badge">Chest</div>
+          <div class="ex-img pushup"></div>
+          <div class="ex-body">
+            <h4>Standard Push-Ups</h4>
+            <p>Full body plank, lower chest to just above ground. Elbows at 45°. The king of bodyweight chest exercises.</p>
+            <div class="ex-meta">
+              <span>📦 4 Sets</span><span>⏱ 15–20 Reps</span><span>😴 60s Rest</span>
+            </div>
+            <div class="muscles-hit"><strong>Muscles:</strong> Chest, Triceps, Shoulders, Core</div>
+          </div>
+        </div>
+        <div class="ex-card">
+          <div class="ex-badge">Legs</div>
+          <div class="ex-img lunge"></div>
+          <div class="ex-body">
+            <h4>Walking Lunges</h4>
+            <p>Step forward and lower back knee toward ground. Alternate legs to build single-leg strength and balance.</p>
+            <div class="ex-meta">
+              <span>📦 4 Sets</span><span>⏱ 12 each leg</span><span>😴 60s Rest</span>
+            </div>
+            <div class="muscles-hit"><strong>Muscles:</strong> Quads, Glutes, Hamstrings, Balance</div>
+          </div>
+        </div>
+        <div class="ex-card">
+          <div class="ex-badge">Core</div>
+          <div class="ex-img mountain-climber"></div>
+          <div class="ex-body">
+            <h4>Mountain Climbers</h4>
+            <p>Push-up position. Drive knees alternately to chest rapidly. Cardio meets core — high intensity, high reward.</p>
+            <div class="ex-meta">
+              <span>📦 4 Sets</span><span>⏱ 30s</span><span>😴 30s Rest</span>
+            </div>
+            <div class="muscles-hit"><strong>Muscles:</strong> Core, Shoulders, Hip Flexors</div>
+          </div>
+        </div>
+        <div class="ex-card">
+          <div class="ex-badge">Back + Biceps</div>
+          <div class="ex-img inverted-row"></div>
+          <div class="ex-body">
+            <h4>Inverted Rows (Table)</h4>
+            <p>Lie under a sturdy table, grip edge, pull chest up. Best home pulling exercise for back width.</p>
+            <div class="ex-meta">
+              <span>📦 4 Sets</span><span>⏱ 12 Reps</span><span>😴 60s Rest</span>
+            </div>
+            <div class="muscles-hit"><strong>Muscles:</strong> Lats, Rhomboids, Biceps</div>
+          </div>
+        </div>
+        <div class="ex-card">
+          <div class="ex-badge">Shoulders</div>
+          <div class="ex-img pike-pushup"></div>
+          <div class="ex-body">
+            <h4>Pike Push-Ups</h4>
+            <p>Hips high in an inverted V. Lower head toward ground between hands. Targets the shoulder press pattern.</p>
+            <div class="ex-meta">
+              <span>📦 4 Sets</span><span>⏱ 12 Reps</span><span>😴 60s Rest</span>
+            </div>
+            <div class="muscles-hit"><strong>Muscles:</strong> Shoulders, Triceps, Upper Chest</div>
+          </div>
+        </div>
+        <div class="ex-card">
+          <div class="ex-badge">Full Body</div>
+          <div class="ex-img burpee"></div>
+          <div class="ex-body">
+            <h4>Burpees</h4>
+            <p>Squat down, jump feet back, push-up, jump feet in, explosive jump up. Full body conditioning king.</p>
+            <div class="ex-meta">
+              <span>📦 4 Sets</span><span>⏱ 10 Reps</span><span>😴 60s Rest</span>
+            </div>
+            <div class="muscles-hit"><strong>Muscles:</strong> Full Body, Cardio</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-content" id="hw-advanced">
+      <div class="exercise-grid">
+        <div class="ex-card">
+          <div class="ex-badge">Chest</div>
+          <div class="ex-img diamond-pushup"></div>
+          <div class="ex-body">
+            <h4>Diamond Push-Ups</h4>
+            <p>Hands close together forming a diamond shape. Shifts load to inner chest and triceps. Elite upper body finisher.</p>
+            <div class="ex-meta">
+              <span>📦 4 Sets</span><span>⏱ 12–15 Reps</span><span>😴 60s Rest</span>
+            </div>
+            <div class="muscles-hit"><strong>Muscles:</strong> Inner Chest, Triceps, Shoulders</div>
+          </div>
+        </div>
+        <div class="ex-card">
+          <div class="ex-badge">Legs</div>
+          <div class="ex-img pistol-squat"></div>
+          <div class="ex-body">
+            <h4>Pistol Squats</h4>
+            <p>Single-leg squat with the free leg extended forward. Demands balance, flexibility and serious leg strength.</p>
+            <div class="ex-meta">
+              <span>📦 4 Sets</span><span>⏱ 6–8 each</span><span>😴 90s Rest</span>
+            </div>
+            <div class="muscles-hit"><strong>Muscles:</strong> Quads, Glutes, Balance</div>
+          </div>
+        </div>
+        <div class="ex-card">
+          <div class="ex-badge">Back</div>
+          <div class="ex-img pullup"></div>
+          <div class="ex-body">
+            <h4>Pull-Ups (Bar/Door)</h4>
+            <p>Dead hang, pull chin above bar using back muscles, not arms. Wide grip builds width; close grip depth.</p>
+            <div class="ex-meta">
+              <span>📦 4 Sets</span><span>⏱ 8–12 Reps</span><span>😴 90s Rest</span>
+            </div>
+            <div class="muscles-hit"><strong>Muscles:</strong> Lats, Biceps, Rear Delts</div>
+          </div>
+        </div>
+        <div class="ex-card">
+          <div class="ex-badge">Shoulders</div>
+          <div class="ex-img handstand-pushup"></div>
+          <div class="ex-body">
+            <h4>Handstand Push-Ups</h4>
+            <p>Hands against wall, fully inverted. Lower head to ground and press up. The ultimate bodyweight shoulder press.</p>
+            <div class="ex-meta">
+              <span>📦 3 Sets</span><span>⏱ 5–8 Reps</span><span>😴 120s Rest</span>
+            </div>
+            <div class="muscles-hit"><strong>Muscles:</strong> Shoulders, Triceps, Traps</div>
+          </div>
+        </div>
+        <div class="ex-card">
+          <div class="ex-badge">Core</div>
+          <div class="ex-img l-sit"></div>
+          <div class="ex-body">
+            <h4>L-Sit Hold</h4>
+            <p>On two chairs, press body up and extend legs horizontal. Requires extraordinary core compression strength.</p>
+            <div class="ex-meta">
+              <span>📦 3 Sets</span><span>⏱ 10–20s</span><span>😴 90s Rest</span>
+            </div>
+            <div class="muscles-hit"><strong>Muscles:</strong> Core, Hip Flexors, Triceps</div>
+          </div>
+        </div>
+        <div class="ex-card">
+          <div class="ex-badge">Full Body</div>
+          <div class="ex-img clap-pushup"></div>
+          <div class="ex-body">
+            <h4>Clap Push-Ups</h4>
+            <p>Explosive push-up where you leave the ground and clap at the top. Builds power, speed and coordination.</p>
+            <div class="ex-meta">
+              <span>📦 4 Sets</span><span>⏱ 8 Reps</span><span>😴 90s Rest</span>
+            </div>
+            <div class="muscles-hit"><strong>Muscles:</strong> Chest, Triceps, Power</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GYM SESSION SECTION -->
+  <section id="gym-session">
+    <div class="section-header">
+      <p class="section-eyebrow">Iron & Steel</p>
+      <h2>GYM SESSION</h2>
+      <p class="section-sub">Barbell, dumbbell and cable movements to build serious size and strength.</p>
+    </div>
+
+    <div class="day-split">
+      <div class="day-card" data-day="chest-tri">
+        <div class="day-header">
+          <span class="day-label">DAY A</span>
+          <h3>Chest & Triceps</h3>
+        </div>
+        <div class="day-exercises">
+          <div class="gym-ex">
+            <div class="gym-ex-num">01</div>
+            <div class="gym-ex-info">
+              <h5>Barbell Bench Press</h5>
+              <p>Lie on bench, grip slightly wider than shoulders. Lower bar to chest, explode up. King of chest mass.</p>
+              <div class="ex-meta small">
+                <span>4 Sets × 6–10 Reps</span><span>90s Rest</span>
+              </div>
+              <div class="tip-box">🎯 <strong>Pro Tip:</strong> Arch your back slightly, plant feet firmly, and squeeze the bar hard throughout.</div>
+            </div>
+          </div>
+          <div class="gym-ex">
+            <div class="gym-ex-num">02</div>
+            <div class="gym-ex-info">
+              <h5>Incline Dumbbell Press</h5>
+              <p>Bench at 30–45°. Press dumbbells up and slightly inward. Targets the upper chest shelf.</p>
+              <div class="ex-meta small">
+                <span>3 Sets × 10–12 Reps</span><span>75s Rest</span>
+              </div>
+              <div class="tip-box">🎯 <strong>Pro Tip:</strong> Don't go too steep — 30° is the sweet spot for upper chest without shoulder takeover.</div>
+            </div>
+          </div>
+          <div class="gym-ex">
+            <div class="gym-ex-num">03</div>
+            <div class="gym-ex-info">
+              <h5>Cable Chest Fly</h5>
+              <p>Arms wide at cable pulleys, bring hands together in hugging motion. Pure chest stretch and contraction.</p>
+              <div class="ex-meta small">
+                <span>3 Sets × 15 Reps</span><span>60s Rest</span>
+              </div>
+              <div class="tip-box">🎯 <strong>Pro Tip:</strong> Slight bend in elbow, focus on squeezing pecs together — not pulling with arms.</div>
+            </div>
+          </div>
+          <div class="gym-ex">
+            <div class="gym-ex-num">04</div>
+            <div class="gym-ex-info">
+              <h5>Skull Crushers</h5>
+              <p>EZ-bar overhead, lower toward forehead keeping elbows fixed. Destroys long head of triceps.</p>
+              <div class="ex-meta small">
+                <span>3 Sets × 12 Reps</span><span>60s Rest</span>
+              </div>
+              <div class="tip-box">🎯 <strong>Pro Tip:</strong> Keep elbows tucked and pointing up — flaring out shifts to chest.</div>
+            </div>
+          </div>
+          <div class="gym-ex">
+            <div class="gym-ex-num">05</div>
+            <div class="gym-ex-info">
+              <h5>Tricep Cable Pushdown</h5>
+              <p>High cable, push bar down locking elbows at sides. Finish with full extension for maximum tricep squeeze.</p>
+              <div class="ex-meta small">
+                <span>3 Sets × 15 Reps</span><span>45s Rest</span>
+              </div>
+              <div class="tip-box">🎯 <strong>Pro Tip:</strong> Don't lean forward — upright posture keeps tension on triceps only.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="day-card" data-day="back-bi">
+        <div class="day-header">
+          <span class="day-label">DAY B</span>
+          <h3>Back & Biceps</h3>
+        </div>
+        <div class="day-exercises">
+          <div class="gym-ex">
+            <div class="gym-ex-num">01</div>
+            <div class="gym-ex-info">
+              <h5>Deadlift</h5>
+              <p>Bar over mid-foot, hip-hinge to grip, drive floor away. The single most powerful mass-builder in existence.</p>
+              <div class="ex-meta small">
+                <span>4 Sets × 4–6 Reps</span><span>120s Rest</span>
+              </div>
+              <div class="tip-box">🎯 <strong>Pro Tip:</strong> Brace core like you're about to take a punch. Neutral spine is non-negotiable.</div>
+            </div>
+          </div>
+          <div class="gym-ex">
+            <div class="gym-ex-num">02</div>
+            <div class="gym-ex-info">
+              <h5>Lat Pulldown</h5>
+              <p>Wide grip, pull bar to upper chest while leaning slightly back. Builds that iconic V-taper.</p>
+              <div class="ex-meta small">
+                <span>4 Sets × 10–12 Reps</span><span>75s Rest</span>
+              </div>
+              <div class="tip-box">🎯 <strong>Pro Tip:</strong> Pull with your elbows, not hands. Imagine you're trying to put your shoulder blades in your back pockets.</div>
+            </div>
+          </div>
+          <div class="gym-ex">
+            <div class="gym-ex-num">03</div>
+            <div class="gym-ex-info">
+              <h5>Seated Cable Row</h5>
+              <p>Neutral grip, pull handle to lower chest, hold 1s. Builds back thickness and spinal erectors.</p>
+              <div class="ex-meta small">
+                <span>3 Sets × 12 Reps</span><span>75s Rest</span>
+              </div>
+              <div class="tip-box">🎯 <strong>Pro Tip:</strong> Full stretch at the start — let your scapula spread — then retract hard.</div>
+            </div>
+          </div>
+          <div class="gym-ex">
+            <div class="gym-ex-num">04</div>
+            <div class="gym-ex-info">
+              <h5>Barbell Curl</h5>
+              <p>Underhand grip, curl bar to chin keeping elbows pinned. The classic bicep mass builder.</p>
+              <div class="ex-meta small">
+                <span>3 Sets × 10–12 Reps</span><span>60s Rest</span>
+              </div>
+              <div class="tip-box">🎯 <strong>Pro Tip:</strong> Slow on the way down (3 seconds). Eccentric tension builds more muscle than the curl itself.</div>
+            </div>
+          </div>
+          <div class="gym-ex">
+            <div class="gym-ex-num">05</div>
+            <div class="gym-ex-info">
+              <h5>Hammer Curls</h5>
+              <p>Neutral grip thumbs up. Targets brachialis which pushes bicep peak higher from underneath.</p>
+              <div class="ex-meta small">
+                <span>3 Sets × 12 Reps</span><span>60s Rest</span>
+              </div>
+              <div class="tip-box">🎯 <strong>Pro Tip:</strong> Alternate arms for better mind-muscle focus. Don't swing — pin elbows.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="day-card" data-day="shoulder-trap">
+        <div class="day-header">
+          <span class="day-label">DAY C</span>
+          <h3>Shoulders & Traps</h3>
+        </div>
+        <div class="day-exercises">
+          <div class="gym-ex">
+            <div class="gym-ex-num">01</div>
+            <div class="gym-ex-info">
+              <h5>Overhead Press (Barbell)</h5>
+              <p>Standing or seated, press bar from chin level to full lockout overhead. The king of shoulder mass.</p>
+              <div class="ex-meta small">
+                <span>4 Sets × 6–8 Reps</span><span>90s Rest</span>
+              </div>
+              <div class="tip-box">🎯 <strong>Pro Tip:</strong> Standing OHP engages more stabilizers; tighten glutes at the top to prevent lumbar stress.</div>
+            </div>
+          </div>
+          <div class="gym-ex">
+            <div class="gym-ex-num">02</div>
+            <div class="gym-ex-info">
+              <h5>Lateral Raises</h5>
+              <p>Dumbbells at sides, raise to shoulder height with slight bend in elbows. Sculpts that wide-shoulder look.</p>
+              <div class="ex-meta small">
+                <span>4 Sets × 15 Reps</span><span>45s Rest</span>
+              </div>
+              <div class="tip-box">🎯 <strong>Pro Tip:</strong> Tilt wrist slightly as if pouring a jug. Lead with elbow, not hand. Go lighter than you think.</div>
+            </div>
+          </div>
+          <div class="gym-ex">
+            <div class="gym-ex-num">03</div>
+            <div class="gym-ex-info">
+              <h5>Face Pulls</h5>
+              <p>Rope at face height, pull to cheeks separating hands at end. Crucial for shoulder health and rear delt width.</p>
+              <div class="ex-meta small">
+                <span>3 Sets × 20 Reps</span><span>45s Rest</span>
+              </div>
+              <div class="tip-box">🎯 <strong>Pro Tip:</strong> External rotate hard at the end. Every shoulder routine should include face pulls — they keep rotator cuffs healthy.</div>
+            </div>
+          </div>
+          <div class="gym-ex">
+            <div class="gym-ex-num">04</div>
+            <div class="gym-ex-info">
+              <h5>Barbell Shrugs</h5>
+              <p>Bar at hip height, shrug shoulders straight up toward ears and hold 1s. Builds trap mountains.</p>
+              <div class="ex-meta small">
+                <span>4 Sets × 15 Reps</span><span>60s Rest</span>
+              </div>
+              <div class="tip-box">🎯 <strong>Pro Tip:</strong> Don't roll shoulders — straight up, straight down. Heavy weight with good form beats light with rolling.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="day-card" data-day="legs-day">
+        <div class="day-header">
+          <span class="day-label">DAY D</span>
+          <h3>Legs & Glutes</h3>
+        </div>
+        <div class="day-exercises">
+          <div class="gym-ex">
+            <div class="gym-ex-num">01</div>
+            <div class="gym-ex-info">
+              <h5>Barbell Back Squat</h5>
+              <p>Bar on traps, squat to parallel or below. The undisputed king of leg development and total body strength.</p>
+              <div class="ex-meta small">
+                <span>4 Sets × 5–8 Reps</span><span>120s Rest</span>
+              </div>
+              <div class="tip-box">🎯 <strong>Pro Tip:</strong> Chest up, knees track over toes, weight on mid-foot. Break at hips and knees simultaneously.</div>
+            </div>
+          </div>
+          <div class="gym-ex">
+            <div class="gym-ex-num">02</div>
+            <div class="gym-ex-info">
+              <h5>Romanian Deadlift</h5>
+              <p>Soft knees, hinge at hips lowering bar along legs until hamstring stretch. Supreme hamstring and glute builder.</p>
+              <div class="ex-meta small">
+                <span>3 Sets × 10 Reps</span><span>90s Rest</span>
+              </div>
+              <div class="tip-box">🎯 <strong>Pro Tip:</strong> Hinge, don't squat. Push hips back and feel the hamstring stretch before returning up.</div>
+            </div>
+          </div>
+          <div class="gym-ex">
+            <div class="gym-ex-num">03</div>
+            <div class="gym-ex-info">
+              <h5>Leg Press</h5>
+              <p>Feet shoulder-width on platform. Drive platform away without locking knees. Safe heavy quad builder.</p>
+              <div class="ex-meta small">
+                <span>4 Sets × 12 Reps</span><span>75s Rest</span>
+              </div>
+              <div class="tip-box">🎯 <strong>Pro Tip:</strong> Foot placement matters — high & wide targets glutes; low & narrow hits more quad.</div>
+            </div>
+          </div>
+          <div class="gym-ex">
+            <div class="gym-ex-num">04</div>
+            <div class="gym-ex-info">
+              <h5>Hip Thrusts</h5>
+              <p>Bar across hips, shoulders on bench. Drive hips to full extension squeezing glutes hard at the top.</p>
+              <div class="ex-meta small">
+                <span>4 Sets × 12 Reps</span><span>75s Rest</span>
+              </div>
+              <div class="tip-box">🎯 <strong>Pro Tip:</strong> Chin to chest to keep spine neutral. Hold at the top for 1–2 seconds for maximum glute contraction.</div>
+            </div>
+          </div>
+          <div class="gym-ex">
+            <div class="gym-ex-num">05</div>
+            <div class="gym-ex-info">
+              <h5>Standing Calf Raises</h5>
+              <p>Toes on edge, full range of motion down through up. Calves need full stretch and full contraction.</p>
+              <div class="ex-meta small">
+                <span>4 Sets × 20 Reps</span><span>45s Rest</span>
+              </div>
+              <div class="tip-box">🎯 <strong>Pro Tip:</strong> Calves are stubborn — go slow (3s up, 3s down) and use full range. High reps work well here.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMS SECTION -->
+  <section id="programs">
+    <div class="section-header">
+      <p class="section-eyebrow">Structured Plans</p>
+      <h2>TRAINING PROGRAMS</h2>
+      <p class="section-sub">Choose a program based on your goal and available time.</p>
+    </div>
+    <div class="programs-grid">
+      <div class="program-card beginner-prog">
+        <div class="prog-badge">🌱 BEGINNER</div>
+        <h3>Foundation Builder</h3>
+        <p class="prog-duration">3 Days/Week · 8 Weeks</p>
+        <p>Full-body workouts covering all major muscle groups. Build movement patterns and a base of strength before specializing.</p>
+        <ul class="prog-list">
+          <li>Day 1 — Full Body A (Squat-based)</li>
+          <li>Day 2 — Rest / Active Recovery</li>
+          <li>Day 3 — Full Body B (Hinge-based)</li>
+          <li>Day 4 — Rest</li>
+          <li>Day 5 — Full Body C (Press-based)</li>
+          <li>Day 6–7 — Rest</li>
+        </ul>
+        <div class="prog-goal"><strong>Goal:</strong> Build base strength, learn form, gain 5–8 kg muscle</div>
+      </div>
+      <div class="program-card intermediate-prog">
+        <div class="prog-badge">⚡ INTERMEDIATE</div>
+        <h3>PPL Hypertrophy</h3>
+        <p class="prog-duration">6 Days/Week · 12 Weeks</p>
+        <p>Push, Pull, Legs split — the gold standard for balanced hypertrophy and strength development.</p>
+        <ul class="prog-list">
+          <li>Day 1 — Push (Chest, Shoulders, Triceps)</li>
+          <li>Day 2 — Pull (Back, Biceps, Rear Delts)</li>
+          <li>Day 3 — Legs (Quads, Hams, Glutes, Calves)</li>
+          <li>Day 4 — Push (Variation)</li>
+          <li>Day 5 — Pull (Variation)</li>
+          <li>Day 6 — Legs (Variation)</li>
+        </ul>
+        <div class="prog-goal"><strong>Goal:</strong> Maximize muscle growth across all groups</div>
+      </div>
+      <div class="program-card advanced-prog">
+        <div class="prog-badge">🔥 ADVANCED</div>
+        <h3>Upper/Lower Power</h3>
+        <p class="prog-duration">4 Days/Week · 16 Weeks</p>
+        <p>Upper/Lower split with power and hypertrophy days alternating. For athletes who want strength AND size.</p>
+        <ul class="prog-list">
+          <li>Day 1 — Upper Power (Bench, Row, Press)</li>
+          <li>Day 2 — Lower Power (Squat, Deadlift)</li>
+          <li>Day 3 — Rest</li>
+          <li>Day 4 — Upper Hypertrophy (Volume)</li>
+          <li>Day 5 — Lower Hypertrophy (Volume)</li>
+          <li>Day 6–7 — Rest</li>
+        </ul>
+        <div class="prog-goal"><strong>Goal:</strong> Strength + size — best of both worlds</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIPS SECTION -->
+  <section id="tips">
+    <div class="section-header">
+      <p class="section-eyebrow">Smarter Training</p>
+      <h2>PRO TIPS</h2>
+    </div>
+    <div class="tips-grid">
+      <div class="tip-card">
+        <div class="tip-icon">🥕</div>
+        <h4>Protein Timing</h4>
+        <p>Consume 0.8–1g of protein per pound of bodyweight daily. Post-workout protein within 2 hours maximizes muscle protein synthesis.</p>
+      </div>
+      <div class="tip-card">
+        <div class="tip-icon">😴</div>
+        <h4>Sleep = Gains</h4>
+        <p>Muscle is built during rest, not training. 7–9 hours of quality sleep doubles growth hormone output compared to under 6 hours.</p>
+      </div>
+      <div class="tip-card">      
+        <div class="tip-icon">📈</div>
+        <h4>Progressive Overload</h4>
+        <p>The body only grows when challenged. Add weight, reps, or sets week over week. Track every session to ensure consistent progress.</p>
+      </div>
+      <div class="tip-card">
+        <div class="tip-icon">🧘</div>
+        <h4>Warm Up Right</h4>
+        <p>5 min light cardio + dynamic stretches before lifting. Cold muscles tear — warm muscles grow. Never skip your warm-up.</p>
+      </div>
+      <div class="tip-card">
+        <div class="tip-icon">💧</div>
+        <h4>Stay Hydrated</h4>
+        <p>Even 2% dehydration drops strength by 10%. Drink 3–4 litres daily, sipping throughout your session, not all at once.</p>
+      </div>
+      <div class="tip-card">
+        <div class="tip-icon">🧠</div>
+        <h4>Mind-Muscle Connection</h4>
+        <p>Focus on the muscle you're training — not just moving the weight. Studies show this increases activation by up to 22%.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo">INTEN<span>SITY</span></div>
+        <p>Your body is the only machine worth mastering.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h5>TRAIN</h5>
+          <a href="#home-workout">Home Workout</a>
+          <a href="#gym-session">Gym Session</a>
+          <a href="#programs">Programs</a>
+        </div>
+        <div>
+          <h5>LEARN</h5>
+          <a href="#muscle-groups">Muscle Groups</a>
+          <a href="#tips">Pro Tips</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Intensity. Built for people who show up.</p>
+    </div>
+  </footer>
+
+  <!-- MUSCLE MODAL -->
+  <div id="muscle-modal" class="modal-overlay" onclick="closeMuscleModal(event)">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeMuscleModal()">✕</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
